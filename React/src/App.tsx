@@ -1,5 +1,5 @@
 import './App.css';
-import 'devextreme/dist/css/dx.fluent.blue.light.css';
+import 'devextreme/dist/css/dx.fluent-next.blue.light.css';
 import { Chat, type ChatTypes } from 'devextreme-react/chat';
 import TileView from 'devextreme-react/tile-view';
 
